@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 
 // API Configuration
-const API_KEY = "AIzaSyACHTL6V3-cwexlUjOHFKa9vuC4cfXu4RM";
+const API_KEY = import.meta.env.VITE_API_KEY;
 const MODEL_NAME = "gemini-2.5-flash-preview-09-2025";
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${API_KEY}`;
 
